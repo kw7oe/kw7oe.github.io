@@ -11,7 +11,7 @@
         "build": "tailwindcss --postcss ./assets/css/postcss.config.js -c ./assets/css/tailwind.config.js -i ./assets/css/main.css -o ./assets/css/styles.css --watch"
     },
     "devDependencies": {
-        "@fullhuman/postcss-purgecss": "^4.x",
+        "@fullhuman/postcss-purgecss": "^9.x",
         "@tailwindcss/aspect-ratio": "^0.x",
         "@tailwindcss/forms": "^0.x",
         "@tailwindcss/line-clamp": "^0.x",
